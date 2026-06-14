@@ -258,8 +258,8 @@ namespace UniversityApp.Migrations
                             Address = "Alexandria, Egypt",
                             CrsId = 1,
                             DepartmentId = 1,
-                            Email = "mahmoud@university.edu",
-                            Name = "Mahmoud Alghonimy",
+                            Email = "abdelrhman@university.edu",
+                            Name = "Abdelrhman Ibrahim Sayed Ahmed",
                             Salary = 8000m
                         },
                         new

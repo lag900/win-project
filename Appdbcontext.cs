@@ -78,7 +78,7 @@ namespace UniversityApp.Data
             );
 
             modelBuilder.Entity<Instructor>().HasData(
-                new Instructor { Id = 1, Name = "Mahmoud Alghonimy", Email = "mahmoud@university.edu", Salary = 8000, Address = "Alexandria, Egypt", DepartmentId = 1, CrsId = 1 },
+                new Instructor { Id = 1, Name = "Abdelrhman Ibrahim Sayed Ahmed", Email = "abdelrhman@university.edu", Salary = 8000, Address = "Alexandria, Egypt", DepartmentId = 1, CrsId = 1 },
                 new Instructor { Id = 2, Name = "Sara Ali", Email = "sara@university.edu", Salary = 7500, Address = "Cairo, Egypt", DepartmentId = 2, CrsId = 3 },
                 new Instructor { Id = 3, Name = "Ahmed Mostafa", Email = "ahmed@university.edu", Salary = 9000, Address = "Giza, Egypt", DepartmentId = 1, CrsId = 2 }
             );

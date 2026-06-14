@@ -180,7 +180,7 @@ namespace UniversityApp.Migrations
                 columns: new[] { "Id", "Address", "CrsId", "DepartmentId", "Email", "ImageUrl", "Name", "Salary" },
                 values: new object[,]
                 {
-                    { 1, "Alexandria, Egypt", 1, 1, "mahmoud@university.edu", null, "Mahmoud Alghonimy", 8000m },
+                    { 1, "Alexandria, Egypt", 1, 1, "abdelrhman@university.edu", null, "Abdelrhman Ibrahim Sayed Ahmed", 8000m },
                     { 2, "Cairo, Egypt", 3, 2, "sara@university.edu", null, "Sara Ali", 7500m },
                     { 3, "Giza, Egypt", 2, 1, "ahmed@university.edu", null, "Ahmed Mostafa", 9000m }
                 });
